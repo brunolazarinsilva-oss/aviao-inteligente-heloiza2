@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Aeroporto Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1> Aeroporto</h1>
+
+    <div class="painel">
+        <img id="imagemAviao" src="aviao.png" alt="Avião">
+
+        <p><strong>Código:</strong> <span id="codigo"></span></p>
+        <p><strong>Origem:</strong> <span id="origem"></span></p>
+        <p><strong>Destino:</strong> <span id="destino"></span></p>
+        <p><strong>Status:</strong> <span id="status"></span></p>
+        <p><strong>Horário:</strong> <span id="horario"></span></p>
+        <p><strong>Altitude:</strong> <span id="altitude"></span> metros</p>
+
+        <button onclick="voo.decolar()">Decolar</button>
+        <button onclick="voo.pousar()">Pousar</button>
+        <button onclick="voo.atualizarStatus('Embarque Final')">Atualizar Status</button>
+        <button onclick="voo.ganharAltitude()">Ganhar Altitude</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
